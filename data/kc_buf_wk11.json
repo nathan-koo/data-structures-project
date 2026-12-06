@@ -1,0 +1,203 @@
+{
+ "event": "KC @ BUF, 2026 Week 11 (synthetic demo fixture)",
+ "props": [
+  {
+   "id": "KC_QB_pass_yds",
+   "label": "KC QB pass yds",
+   "team": "KC",
+   "stat_key": "pass_yds_KC",
+   "line": 274.5,
+   "over_odds": -115,
+   "under_odds": -105
+  },
+  {
+   "id": "KC_QB_pass_tds",
+   "label": "KC QB pass TDs",
+   "team": "KC",
+   "stat_key": "pass_tds_KC",
+   "line": 1.5,
+   "over_odds": -135,
+   "under_odds": 110
+  },
+  {
+   "id": "KC_QB_completions",
+   "label": "KC QB completions",
+   "team": "KC",
+   "stat_key": "pass_cmp_KC",
+   "line": 23.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "KC_TE_rec_yds",
+   "label": "KC TE rec yds",
+   "team": "KC",
+   "stat_key": "rec_yds_KC_TE",
+   "line": 62.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "KC_TE_receptions",
+   "label": "KC TE receptions",
+   "team": "KC",
+   "stat_key": "receptions_KC_TE",
+   "line": 5.5,
+   "over_odds": -120,
+   "under_odds": 100
+  },
+  {
+   "id": "KC_WR1_rec_yds",
+   "label": "KC WR1 rec yds",
+   "team": "KC",
+   "stat_key": "rec_yds_KC_WR1",
+   "line": 68.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "KC_WR1_receptions",
+   "label": "KC WR1 receptions",
+   "team": "KC",
+   "stat_key": "receptions_KC_WR1",
+   "line": 4.5,
+   "over_odds": -125,
+   "under_odds": 105
+  },
+  {
+   "id": "KC_WR2_rec_yds",
+   "label": "KC WR2 rec yds",
+   "team": "KC",
+   "stat_key": "rec_yds_KC_WR2",
+   "line": 44.5,
+   "over_odds": -105,
+   "under_odds": -115
+  },
+  {
+   "id": "KC_RB_rush_yds",
+   "label": "KC RB rush yds",
+   "team": "KC",
+   "stat_key": "rush_yds_KC_RB",
+   "line": 58.5,
+   "over_odds": -115,
+   "under_odds": -105
+  },
+  {
+   "id": "KC_RB_rec_yds",
+   "label": "KC RB rec yds",
+   "team": "KC",
+   "stat_key": "rec_yds_KC_RB",
+   "line": 22.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_QB_pass_yds",
+   "label": "BUF QB pass yds",
+   "team": "BUF",
+   "stat_key": "pass_yds_BUF",
+   "line": 249.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_QB_pass_tds",
+   "label": "BUF QB pass TDs",
+   "team": "BUF",
+   "stat_key": "pass_tds_BUF",
+   "line": 1.5,
+   "over_odds": -125,
+   "under_odds": 105
+  },
+  {
+   "id": "BUF_QB_rush_yds",
+   "label": "BUF QB rush yds",
+   "team": "BUF",
+   "stat_key": "rush_yds_BUF_QB",
+   "line": 32.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_WR1_rec_yds",
+   "label": "BUF WR1 rec yds",
+   "team": "BUF",
+   "stat_key": "rec_yds_BUF_WR1",
+   "line": 71.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_WR1_receptions",
+   "label": "BUF WR1 receptions",
+   "team": "BUF",
+   "stat_key": "receptions_BUF_WR1",
+   "line": 5.5,
+   "over_odds": -115,
+   "under_odds": -105
+  },
+  {
+   "id": "BUF_TE_rec_yds",
+   "label": "BUF TE rec yds",
+   "team": "BUF",
+   "stat_key": "rec_yds_BUF_TE",
+   "line": 38.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_RB_rush_yds",
+   "label": "BUF RB rush yds",
+   "team": "BUF",
+   "stat_key": "rush_yds_BUF_RB",
+   "line": 64.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_WR2_rec_yds",
+   "label": "BUF WR2 rec yds",
+   "team": "BUF",
+   "stat_key": "rec_yds_BUF_WR2",
+   "line": 41.5,
+   "over_odds": -105,
+   "under_odds": -115
+  },
+  {
+   "id": "BUF_RB_receptions",
+   "label": "BUF RB receptions",
+   "team": "BUF",
+   "stat_key": "receptions_BUF_RB",
+   "line": 2.5,
+   "over_odds": -140,
+   "under_odds": 115
+  },
+  {
+   "id": "KC_team_total",
+   "label": "KC team total",
+   "team": "KC",
+   "stat_key": "team_points_KC",
+   "line": 24.5,
+   "over_odds": -110,
+   "under_odds": -110
+  },
+  {
+   "id": "BUF_team_total",
+   "label": "BUF team total",
+   "team": "BUF",
+   "stat_key": "team_points_BUF",
+   "line": 23.5,
+   "over_odds": -105,
+   "under_odds": -115
+  },
+  {
+   "id": "game_total",
+   "label": "Game total",
+   "team": "",
+   "stat_key": "game_total",
+   "line": 48.5,
+   "over_odds": -110,
+   "under_odds": -110
+  }
+ ]
+}

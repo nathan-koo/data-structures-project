@@ -1,0 +1,195 @@
+{
+ "event": "NYJ @ KC, 2026-11-08 (Week 9): real box scores; game and team totals from nflverse market lines; player lines are season medians at -110, not a book's",
+ "props": [
+  {
+   "id": "Geno_Smith__pass_yds",
+   "label": "Geno Smith pass yds",
+   "team": "NYJ",
+   "stat_key": "pass_yds_Geno_Smith",
+   "line": 249.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Geno Smith"
+  },
+  {
+   "id": "Geno_Smith__pass_tds",
+   "label": "Geno Smith pass tds",
+   "team": "NYJ",
+   "stat_key": "pass_tds_Geno_Smith",
+   "line": 0.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Geno Smith"
+  },
+  {
+   "id": "Geno_Smith__pass_cmp",
+   "label": "Geno Smith pass cmp",
+   "team": "NYJ",
+   "stat_key": "pass_cmp_Geno_Smith",
+   "line": 19.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Geno Smith"
+  },
+  {
+   "id": "Garrett_Wilson__rec_yds",
+   "label": "Garrett Wilson rec yds",
+   "team": "NYJ",
+   "stat_key": "rec_yds_Garrett_Wilson",
+   "line": 67.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Garrett Wilson"
+  },
+  {
+   "id": "Garrett_Wilson__receptions",
+   "label": "Garrett Wilson receptions",
+   "team": "NYJ",
+   "stat_key": "receptions_Garrett_Wilson",
+   "line": 5.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Garrett Wilson"
+  },
+  {
+   "id": "Adonai_Mitchell__rec_yds",
+   "label": "Adonai Mitchell rec yds",
+   "team": "NYJ",
+   "stat_key": "rec_yds_Adonai_Mitchell",
+   "line": 61.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Adonai Mitchell"
+  },
+  {
+   "id": "Adonai_Mitchell__receptions",
+   "label": "Adonai Mitchell receptions",
+   "team": "NYJ",
+   "stat_key": "receptions_Adonai_Mitchell",
+   "line": 4.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Adonai Mitchell"
+  },
+  {
+   "id": "Braelon_Allen__rush_yds",
+   "label": "Braelon Allen rush yds",
+   "team": "NYJ",
+   "stat_key": "rush_yds_Braelon_Allen",
+   "line": 68.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Braelon Allen"
+  },
+  {
+   "id": "Patrick_Mahomes__pass_yds",
+   "label": "Patrick Mahomes pass yds",
+   "team": "KC",
+   "stat_key": "pass_yds_Patrick_Mahomes",
+   "line": 245.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Patrick Mahomes"
+  },
+  {
+   "id": "Patrick_Mahomes__pass_tds",
+   "label": "Patrick Mahomes pass tds",
+   "team": "KC",
+   "stat_key": "pass_tds_Patrick_Mahomes",
+   "line": 1.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Patrick Mahomes"
+  },
+  {
+   "id": "Patrick_Mahomes__pass_cmp",
+   "label": "Patrick Mahomes pass cmp",
+   "team": "KC",
+   "stat_key": "pass_cmp_Patrick_Mahomes",
+   "line": 19.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Patrick Mahomes"
+  },
+  {
+   "id": "Travis_Kelce__rec_yds",
+   "label": "Travis Kelce rec yds",
+   "team": "KC",
+   "stat_key": "rec_yds_Travis_Kelce",
+   "line": 58.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Travis Kelce"
+  },
+  {
+   "id": "Travis_Kelce__receptions",
+   "label": "Travis Kelce receptions",
+   "team": "KC",
+   "stat_key": "receptions_Travis_Kelce",
+   "line": 3.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Travis Kelce"
+  },
+  {
+   "id": "Rashee_Rice__rec_yds",
+   "label": "Rashee Rice rec yds",
+   "team": "KC",
+   "stat_key": "rec_yds_Rashee_Rice",
+   "line": 67.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Rashee Rice"
+  },
+  {
+   "id": "Rashee_Rice__receptions",
+   "label": "Rashee Rice receptions",
+   "team": "KC",
+   "stat_key": "receptions_Rashee_Rice",
+   "line": 5.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Rashee Rice"
+  },
+  {
+   "id": "Kenneth_Walker_III__rush_yds",
+   "label": "Kenneth Walker III rush yds",
+   "team": "KC",
+   "stat_key": "rush_yds_Kenneth_Walker_III",
+   "line": 116.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": "Kenneth Walker III"
+  },
+  {
+   "id": "KC_team_total",
+   "label": "KC team total",
+   "team": "KC",
+   "stat_key": "team_points_KC",
+   "line": 27.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": ""
+  },
+  {
+   "id": "NYJ_team_total",
+   "label": "NYJ team total",
+   "team": "NYJ",
+   "stat_key": "team_points_NYJ",
+   "line": 18.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": ""
+  },
+  {
+   "id": "game_total",
+   "label": "Game total",
+   "team": "",
+   "stat_key": "game_total",
+   "line": 46.5,
+   "over_odds": -110,
+   "under_odds": -110,
+   "player": ""
+  }
+ ]
+}
