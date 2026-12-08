@@ -45,12 +45,6 @@ Math: counting, fractions, one minus, one plus, one product and one /.
 1. Each prop's probability is the book's. P(over) = risk / (risk + win)
 2. For two props of the same team, count how often the second went over minus how often it went over overall. and if that lift is significant.
 
-A parlay is walked in topological order; each leg is the book's number plus the lift from its strongest
-   earlier parent
-
-Ex: a TE's receptions went over in 42% of games, but in 79% of games where the QB's passing yards
-also did. Lift +0.36, so 0.545 becomes 0.906 in a parlay with passing yards.
-
 ## Where each structure does its job
 
 | structure | class | in the app | why |
