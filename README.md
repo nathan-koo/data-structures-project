@@ -78,7 +78,7 @@ make test checks each class against the library on seeded random inputs; make bo
 
 ## Tests
 
-The odds formula; load; lift by hand, including missed games; the chain == the product when legs are independent, a child gains exactly its strongest parent's lift. main prints. Each class against dict, heapq, graphlib; probe wrap-around, full table, resize, heap invariant.
+The odds formula; load; lift by hand, including missed games; the chain == the product when legs are independent, a child gains exactly its strongest parent's lift. main prints. Each class against dict, heapq, graphlib; probe wrap-around, full table, resize, heap invariant. For further color: 13 unit tests; 8 check the model against simple arithmetic: the odds formula. 5 check the three classes vs. library as an oracle on seeded random inputs: think HashTable vs dict, MinHeap vs heapq, and topological_sort vs graphlib.
 
 / Got rid of the old text I made for the add.py
 
